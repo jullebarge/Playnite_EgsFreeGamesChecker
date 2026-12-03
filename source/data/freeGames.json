@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:14:01Z",
-  "lastEgsRun": "2026-12-02T14:14:01Z",
+  "generatedAt": "2026-12-03T18:33:44Z",
+  "lastEgsRun": "2026-12-03T18:33:44Z",
   "backfillId": "2026-11-05T10:12:23Z",
-  "count": 710,
+  "count": 711,
   "games": [
     {
       "title": "Subnautica",
@@ -11036,6 +11036,22 @@
         "games/edition/base",
         "games/edition",
         "games"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Mystery Game 1 - Holiday Sale 2026",
+      "normalizedTitle": "mystery game 1  holiday sale 2026",
+      "offerId": "641526672f1141f68b0c0d2ae293e523",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-10T16:00:00Z",
+      "endDate": "2026-12-17T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
       ],
       "source": "egs"
     }
