@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T06:30:05Z",
-  "lastEgsRun": "2026-12-10T06:30:05Z",
+  "generatedAt": "2026-12-11T08:17:17Z",
+  "lastEgsRun": "2026-12-11T08:17:17Z",
   "backfillId": "2026-11-05T10:12:23Z",
-  "count": 711,
+  "count": 713,
   "games": [
     {
       "title": "Subnautica",
@@ -11046,6 +11046,38 @@
       "namespace": "d5241c76f178492ea1540fce45616757",
       "startDate": "2026-12-10T16:00:00Z",
       "endDate": "2026-12-17T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Skull and Bones Deluxe Edition",
+      "normalizedTitle": "skull and bones deluxe edition",
+      "offerId": "641526672f1141f68b0c0d2ae293e523",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-10T16:00:00Z",
+      "endDate": "2026-12-17T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Mystery Game 2 - Holiday Sale 2026",
+      "normalizedTitle": "mystery game 2  holiday sale 2026",
+      "offerId": "b5d4165634b946f2a40e5162a7b6288f",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-17T16:00:00Z",
+      "endDate": "2026-12-18T16:00:00Z",
       "type": "OTHERS",
       "categories": [
         "freegames/vaulted",
