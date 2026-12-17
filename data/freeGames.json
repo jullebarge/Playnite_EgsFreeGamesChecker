@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T23:17:29Z",
-  "lastEgsRun": "2026-12-16T23:17:29Z",
+  "generatedAt": "2026-12-17T20:52:28Z",
+  "lastEgsRun": "2026-12-17T20:52:28Z",
   "backfillId": "2026-11-05T10:12:23Z",
-  "count": 713,
+  "count": 715,
   "games": [
     {
       "title": "Subnautica",
@@ -11072,12 +11072,44 @@
       "source": "egs"
     },
     {
+      "title": "My Time at Sandrock",
+      "normalizedTitle": "my time at sandrock",
+      "offerId": "b5d4165634b946f2a40e5162a7b6288f",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-17T16:00:00Z",
+      "endDate": "2026-12-18T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
       "title": "Mystery Game 2 - Holiday Sale 2026",
       "normalizedTitle": "mystery game 2  holiday sale 2026",
       "offerId": "b5d4165634b946f2a40e5162a7b6288f",
       "namespace": "d5241c76f178492ea1540fce45616757",
       "startDate": "2026-12-17T16:00:00Z",
       "endDate": "2026-12-18T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Mystery Game 3 - Holiday Sale 2026",
+      "normalizedTitle": "mystery game 3  holiday sale 2026",
+      "offerId": "7b086ec5e2da42aa95a0197c4bea79e2",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-18T16:00:00Z",
+      "endDate": "2026-12-19T16:00:00Z",
       "type": "OTHERS",
       "categories": [
         "freegames/vaulted",
