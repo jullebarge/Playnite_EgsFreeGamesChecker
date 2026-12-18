@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:52:28Z",
-  "lastEgsRun": "2026-12-17T20:52:28Z",
+  "generatedAt": "2026-12-18T20:53:34Z",
+  "lastEgsRun": "2026-12-18T20:53:34Z",
   "backfillId": "2026-11-05T10:12:23Z",
-  "count": 715,
+  "count": 717,
   "games": [
     {
       "title": "Subnautica",
@@ -11110,6 +11110,38 @@
       "namespace": "d5241c76f178492ea1540fce45616757",
       "startDate": "2026-12-18T16:00:00Z",
       "endDate": "2026-12-19T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "PlateUp!",
+      "normalizedTitle": "plateup",
+      "offerId": "7b086ec5e2da42aa95a0197c4bea79e2",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-18T16:00:00Z",
+      "endDate": "2026-12-19T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Mystery Game 4 - Holiday Sale 2026",
+      "normalizedTitle": "mystery game 4  holiday sale 2026",
+      "offerId": "72467132b3e742c79481a79eaf6c9acc",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-19T16:00:00Z",
+      "endDate": "2026-12-20T16:00:00Z",
       "type": "OTHERS",
       "categories": [
         "freegames/vaulted",
