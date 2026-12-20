@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T19:59:32Z",
-  "lastEgsRun": "2026-12-19T19:59:32Z",
+  "generatedAt": "2026-12-20T20:22:45Z",
+  "lastEgsRun": "2026-12-20T20:22:45Z",
   "backfillId": "2026-11-05T10:12:23Z",
-  "count": 719,
+  "count": 721,
   "games": [
     {
       "title": "Subnautica",
@@ -11168,12 +11168,44 @@
       "source": "egs"
     },
     {
+      "title": "Graveyard Keeper",
+      "normalizedTitle": "graveyard keeper",
+      "offerId": "81a75596086e4f83892d91474be74590",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-20T16:00:00Z",
+      "endDate": "2026-12-21T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
       "title": "Mystery Game 5 - Holiday Sale 2026",
       "normalizedTitle": "mystery game 5  holiday sale 2026",
       "offerId": "81a75596086e4f83892d91474be74590",
       "namespace": "d5241c76f178492ea1540fce45616757",
       "startDate": "2026-12-20T16:00:00Z",
       "endDate": "2026-12-21T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Mystery Game 6 - Holiday Sale 2026",
+      "normalizedTitle": "mystery game 6  holiday sale 2026",
+      "offerId": "74af9838712c44f7a8c3fd70a42b8acb",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-21T16:00:00Z",
+      "endDate": "2026-12-22T16:00:00Z",
       "type": "OTHERS",
       "categories": [
         "freegames/vaulted",
