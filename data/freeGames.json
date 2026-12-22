@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T23:21:58Z",
-  "lastEgsRun": "2026-12-21T23:21:58Z",
+  "generatedAt": "2026-12-22T21:43:44Z",
+  "lastEgsRun": "2026-12-22T21:43:44Z",
   "backfillId": "2026-11-05T10:12:23Z",
-  "count": 723,
+  "count": 725,
   "games": [
     {
       "title": "Subnautica",
@@ -11232,12 +11232,44 @@
       "source": "egs"
     },
     {
+      "title": "Dungeon Clawler",
+      "normalizedTitle": "dungeon clawler",
+      "offerId": "b2472cbf4aba450cb3b11381e23636a8",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-22T16:00:00Z",
+      "endDate": "2026-12-23T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
       "title": "Mystery Game 7 - Holiday Sale 2026",
       "normalizedTitle": "mystery game 7  holiday sale 2026",
       "offerId": "b2472cbf4aba450cb3b11381e23636a8",
       "namespace": "d5241c76f178492ea1540fce45616757",
       "startDate": "2026-12-22T16:00:00Z",
       "endDate": "2026-12-23T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Mystery Game 8 - Holiday Sale 2026",
+      "normalizedTitle": "mystery game 8  holiday sale 2026",
+      "offerId": "86cc1add6fcb4338a3507126ecb8c12b",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-23T16:00:00Z",
+      "endDate": "2026-12-24T16:00:00Z",
       "type": "OTHERS",
       "categories": [
         "freegames/vaulted",
