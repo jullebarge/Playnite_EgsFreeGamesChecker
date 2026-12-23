@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T21:43:44Z",
-  "lastEgsRun": "2026-12-22T21:43:44Z",
+  "generatedAt": "2026-12-23T21:42:00Z",
+  "lastEgsRun": "2026-12-23T21:42:00Z",
   "backfillId": "2026-11-05T10:12:23Z",
-  "count": 725,
+  "count": 727,
   "games": [
     {
       "title": "Subnautica",
@@ -11264,12 +11264,44 @@
       "source": "egs"
     },
     {
+      "title": "Fortune Seller",
+      "normalizedTitle": "fortune seller",
+      "offerId": "86cc1add6fcb4338a3507126ecb8c12b",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-23T16:00:00Z",
+      "endDate": "2026-12-24T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
       "title": "Mystery Game 8 - Holiday Sale 2026",
       "normalizedTitle": "mystery game 8  holiday sale 2026",
       "offerId": "86cc1add6fcb4338a3507126ecb8c12b",
       "namespace": "d5241c76f178492ea1540fce45616757",
       "startDate": "2026-12-23T16:00:00Z",
       "endDate": "2026-12-24T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Mystery Game 9 - Holiday Sale 2026",
+      "normalizedTitle": "mystery game 9  holiday sale 2026",
+      "offerId": "b515df1279a240a493e3841f3e6a0dc3",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-24T16:00:00Z",
+      "endDate": "2026-12-25T16:00:00Z",
       "type": "OTHERS",
       "categories": [
         "freegames/vaulted",
