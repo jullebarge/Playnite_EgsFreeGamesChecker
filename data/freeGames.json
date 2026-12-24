@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T21:42:00Z",
-  "lastEgsRun": "2026-12-23T21:42:00Z",
+  "generatedAt": "2026-12-24T21:43:47Z",
+  "lastEgsRun": "2026-12-24T21:43:47Z",
   "backfillId": "2026-11-05T10:12:23Z",
-  "count": 727,
+  "count": 729,
   "games": [
     {
       "title": "Subnautica",
@@ -11302,6 +11302,38 @@
       "namespace": "d5241c76f178492ea1540fce45616757",
       "startDate": "2026-12-24T16:00:00Z",
       "endDate": "2026-12-25T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Sea of Stars: Sunset Edition",
+      "normalizedTitle": "sea of stars sunset edition",
+      "offerId": "b515df1279a240a493e3841f3e6a0dc3",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-24T16:00:00Z",
+      "endDate": "2026-12-25T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Mystery Game 10 - Holiday Sale 2026",
+      "normalizedTitle": "mystery game 10  holiday sale 2026",
+      "offerId": "b147a2be906141109b85a94b5a8d54e0",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-25T16:00:00Z",
+      "endDate": "2026-12-26T16:00:00Z",
       "type": "OTHERS",
       "categories": [
         "freegames/vaulted",
