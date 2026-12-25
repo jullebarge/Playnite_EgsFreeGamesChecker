@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T21:43:47Z",
-  "lastEgsRun": "2026-12-24T21:43:47Z",
+  "generatedAt": "2026-12-25T21:44:34Z",
+  "lastEgsRun": "2026-12-25T21:44:34Z",
   "backfillId": "2026-11-05T10:12:23Z",
-  "count": 729,
+  "count": 731,
   "games": [
     {
       "title": "Subnautica",
@@ -11328,12 +11328,44 @@
       "source": "egs"
     },
     {
+      "title": "DEATHLOOP",
+      "normalizedTitle": "deathloop",
+      "offerId": "b147a2be906141109b85a94b5a8d54e0",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-25T16:00:00Z",
+      "endDate": "2026-12-26T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
       "title": "Mystery Game 10 - Holiday Sale 2026",
       "normalizedTitle": "mystery game 10  holiday sale 2026",
       "offerId": "b147a2be906141109b85a94b5a8d54e0",
       "namespace": "d5241c76f178492ea1540fce45616757",
       "startDate": "2026-12-25T16:00:00Z",
       "endDate": "2026-12-26T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Mystery Game 11 - Holiday Sale 2026",
+      "normalizedTitle": "mystery game 11  holiday sale 2026",
+      "offerId": "a8e2ea044b3940f5ac72d4a6b287f3b4",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-26T16:00:00Z",
+      "endDate": "2026-12-27T16:00:00Z",
       "type": "OTHERS",
       "categories": [
         "freegames/vaulted",
