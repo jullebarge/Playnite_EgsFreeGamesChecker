@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T21:44:34Z",
-  "lastEgsRun": "2026-12-25T21:44:34Z",
+  "generatedAt": "2026-12-26T20:33:50Z",
+  "lastEgsRun": "2026-12-26T20:33:50Z",
   "backfillId": "2026-11-05T10:12:23Z",
-  "count": 731,
+  "count": 733,
   "games": [
     {
       "title": "Subnautica",
@@ -11366,6 +11366,38 @@
       "namespace": "d5241c76f178492ea1540fce45616757",
       "startDate": "2026-12-26T16:00:00Z",
       "endDate": "2026-12-27T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "UNBEATABLE",
+      "normalizedTitle": "unbeatable",
+      "offerId": "a8e2ea044b3940f5ac72d4a6b287f3b4",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-26T16:00:00Z",
+      "endDate": "2026-12-27T16:00:00Z",
+      "type": "OTHERS",
+      "categories": [
+        "freegames/vaulted",
+        "freegames",
+        "games",
+        "applications"
+      ],
+      "source": "egs"
+    },
+    {
+      "title": "Mystery Game 12 - Holiday Sale 2026",
+      "normalizedTitle": "mystery game 12  holiday sale 2026",
+      "offerId": "c44e9c5a41fd409baca8acb28887ecd8",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "startDate": "2026-12-27T16:00:00Z",
+      "endDate": "2026-12-28T16:00:00Z",
       "type": "OTHERS",
       "categories": [
         "freegames/vaulted",
